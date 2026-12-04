@@ -32,7 +32,7 @@ class Vehicle(ABC):
     def describe(self):
         pass
 # ===== Jeepney class (Developer A) =====
-
+# ===== Tricycle class (Developer B) =====
 class Tricycle(Vehicle):
 
     def __init__(self, plate_number, capacity, barangay):
