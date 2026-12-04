@@ -17,11 +17,12 @@ class Vehicle(ABC):
     def get_capacity(self):
         return self.__capacity
 
-    def set_capacity(self):
+    def set_capacity(self, capacity):
         if type(capacity) == int and capacity > 0:
             self.__capacity = capacity
         else:
-            print("invalid capacity.)
+            print("Invalid capacity.")
+
 
     @abstractmethod
     def compute_fare(self, distance_km):
