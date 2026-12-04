@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: 
+# Authors: Adriel Jade D. Orencio
 # Section: 
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
